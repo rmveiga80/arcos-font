@@ -1,0 +1,49 @@
+FONTLOG da fonte Arcos
+======================
+
+Este arquivo registra a história da fonte Arcos, como pede a
+SIL Open Font License. / This file records the history of the
+Arcos typeface, as recommended by the SIL Open Font License.
+
+Sobre / Basic Font Information
+------------------------------
+Arcos é uma fonte geométrica de exibição desenhada a partir da
+fachada dos Arcos da Lapa, no Rio de Janeiro. O n é o arco de
+baixo da fachada, o furo do o e dos pingos é o vão redondo, e
+as hastes são os pilares. Todas as letras têm o mesmo traço.
+
+A família tem dois estilos, ambos Black:
+- Arcos: vão largo, como os arcos de baixo da fachada.
+- Arcos Condensed: vão estreito, como os arcos de cima.
+
+Cobertura: latim básico, maiúsculas e minúsculas, acentos do
+português, números e pontuação comum (117 glifos).
+
+Arcos is a geometric display typeface drawn from the façade of
+the Arcos da Lapa (Lapa Aqueduct) in Rio de Janeiro, Brazil.
+
+Changelog
+---------
+10 Dec 2026 (@rmveiga) Arcos v0.400
+- Primeira versão pública sob a SIL OFL 1.1.
+- Aspas tipográficas (‘ ’ “ ”) feitas a partir da vírgula.
+- Kerning óptico: 1.174 pares na Arcos e 1.144 na Condensed.
+- Metadados: copyright, designer e licença nos campos do arquivo.
+
+07 Dec 2026 (@rmveiga) Arcos v0.300
+- Maiúsculas desenhadas com as mesmas peças e o mesmo traço.
+
+07 Dec 2026 (@rmveiga) Arcos v0.200
+- Arcos Condensed: vão do n de 70 para 34 unidades.
+- O com furo redondo de 48%.
+
+07 Dec 2026 (@rmveiga) Arcos v0.100
+- Primeiro desenho: minúsculas, acentos, números e pontuação.
+
+Autoria / Acknowledgements
+--------------------------
+N: @rmveiga
+W: https://github.com/rmveiga80
+D: Conceito, direção e aprovação de cada versão da fonte Arcos.
+   Os glifos são construídos em código a partir dessas decisões
+   (pasta sources/).

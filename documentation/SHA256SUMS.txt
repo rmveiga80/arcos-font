@@ -1,0 +1,4 @@
+ee0df36e662b952c8bb8b9614ed8020763b22fef2bfcb99b8597ab21298d9995  fonts/ttf/Arcos-Black.ttf
+4d8c1ef785b2eb862acb6c5964a441530e544440f07b1b328ef30d9b056b5146  fonts/ttf/ArcosCondensed-Black.ttf
+27d51ddc79f906aebf7d5573f0cae75f9f321224107b50f6ba9028e69e500e67  fonts/webfonts/Arcos-Black.woff2
+29dd8834772cd4217153aa7c270fe7d9891f320cd2c6391c3e2fab661ba4c61b  fonts/webfonts/ArcosCondensed-Black.woff2
